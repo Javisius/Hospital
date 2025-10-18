@@ -1,0 +1,10 @@
+/**
+ * Enumeración que representa los tipos de cita médica
+ * que pueden agendarse dentro del sistema del hospital.
+ */
+public enum TipoCita {
+    CONSULTA,
+    CIRUGIA,
+    TERAPIA,
+    DIAGNOSTICO;
+}
